@@ -131,6 +131,14 @@ echo '{"content": "initial message"}' | hop publish -f BLOB test.topic2 --no-aut
 * conda: https://anaconda.org/scimma/hop-client
 
 ## Troubleshooting
+If you have set up an account and stored your credentials correctly, but are having issues, try methods in this section. You can also gather verbose logging from the `hop-client` by using the `debug` flag via `hop -d ...`. 
+
+### Errors involving `messages remain unsent` or `Broker transport failure`
+Errors like this suggest that your network may be blocking outbound connections on port 9092. 
+
+Test to see if this port is open on your network: (this will quickly print `P0` if the port is open; if not, it will hang for a minute and then print `1`)
+`echo 'test' | nc -w 10 kafka.scimma.org 9092; echo $?`
+
 ### Request Group Access (if needed)
 Once your account has been approved, you will have the `SCiMMA Active Collaborator` status, which should automatically grant you access to Hopskotch as a `kafkaUser`.
 
