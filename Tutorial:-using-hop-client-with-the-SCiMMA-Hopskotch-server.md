@@ -125,13 +125,14 @@ echo '{"content": "initial message"}' | hop publish -f BLOB test.topic2 --no-aut
 * `hop-client`: https://github.com/scimma/hop-client
   * Docs: https://hop-client.readthedocs.io/en/latest/index.html
 * hop app template: https://github.com/scimma/hop-app-template
+* hop plugin template: https://github.com/scimma/hop-plugin-template
 
 ### `hop-client` package repositories
 * pypi: https://pypi.org/project/hop-client/
 * conda: https://anaconda.org/scimma/hop-client
 
 ### SCiMMA webpages
-* homepage https://hop.scimma.org/
+* homepage: https://hop.scimma.org/
 
 ## Troubleshooting
 If you have set up an account and stored your credentials correctly, but are having issues, try methods in this section. You can also gather verbose logging from the `hop-client` by using the `debug` flag via `hop -d ...`. 
