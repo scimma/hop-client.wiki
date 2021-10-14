@@ -23,7 +23,7 @@ When installing `hop-client`, a virtual environment is recommended to manage pac
   ```
   conda create --name hop-venv python=3.8
   conda activate hop-venv
-  conda install hop-client
+  conda install -c conda-forge hop-client
   ```
 
 Verify your installation by checking `hop --version`:
