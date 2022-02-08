@@ -27,7 +27,6 @@ When installing `hop-client`, a virtual environment is recommended to manage pac
   ```
 
 Verify your installation via `hop --version` or `hop --help`.
-```
 
 The `hop-client` also allows you to interact with the Hopskotch server network; see [hop.SCiMMA](https://hop.scimma.org) for more information.
 
