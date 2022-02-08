@@ -26,10 +26,7 @@ When installing `hop-client`, a virtual environment is recommended to manage pac
   conda install -c conda-forge hop-client
   ```
 
-Verify your installation by checking `hop --version`:
-```
-hop --version
-  hop version 0.4
+Verify your installation via `hop --version` or `hop --help`.
 ```
 
 The `hop-client` also allows you to interact with the Hopskotch server network; see [hop.SCiMMA](https://hop.scimma.org) for more information.
@@ -53,10 +50,10 @@ hop auth locate
 ## Using `hop-client`
 
 ### Accessing Hopskotch topics
-Once you have your credentials, you will be able to read from public topics, such as GCN Circulars or the Hopskotch system heartbeat:
+Once you have your credentials, you will be able to read from public topics, such as GCN Circulars or the Hopskotch system heartbeat (enter `Ctrl-C` to exit the commands):
 ```
-$ hop subscribe --persist kafka://kafka.scimma.org/sys.heartbeat
-$ hop subscribe --persist kafka://kafka.scimma.org/gcn.circular
+$ hop subscribe kafka://kafka.scimma.org/sys.heartbeat
+$ hop subscribe kafka://kafka.scimma.org/gcn.circular
 ```
 
 A full list of topics can be found via `hop list-topics kafka://kafka.scimma.org`. To access topics in other groups, a SCiMMA group admin must add you to the corresponding group.
@@ -82,7 +79,7 @@ The `hop subscribe` function can be used to read messages incoming messages (as 
 
 For example, to indefinitely read messages from the `sys.heartbeat`:
 ```
-hop subscribe --persist kafka://kafka.scimma.org/sys.heartbeat
+hop subscribe kafka://kafka.scimma.org/sys.heartbeat
 ```
 
 To read all messages from the `gcn.circular` topic (warning: this contains many messages and may fill your terminal):
