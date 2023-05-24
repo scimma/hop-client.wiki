@@ -3,7 +3,7 @@ This tutorial demonstrates how to use the `hop-client` to connect to the [SCiMMA
 ## Account Setup
 To connect to a Hopskotch server, a Hopskotch user account and credentials are needed.
 
-Sign up for an account at https://my.hop.scimma.org/hopauth. Follow the directions to create an account (or go directly to https://registry.scimma.org/registry/co_petitions/start/coef:127). Select your corresponding institution from the dropdown (under Google) and click `Begin` to start the account setup process. Once this is completed, your account can be approved.
+Sign up for an account at https://my.hop.scimma.org/hopauth. Follow the directions to create an account. Select your corresponding institution from the dropdown (under Google) and click `Begin` to start the account setup process. Once this is completed, your account can be approved.
 
 For more information, see the [Hopskotch Authenticator docs](https://github.com/scimma/scimma-admin/blob/master/doc/hopauth_guide.md#hopauth-for-users) for details on account management.
 
