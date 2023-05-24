@@ -87,22 +87,6 @@ hop subscribe kafka://kafka.scimma.org/gcn.circular -s EARLIEST
 ```
 
 # Miscellaneous
-## Using the development Hopskotch instance
-There are two instances of Hopskotch: production (prod) and development (dev). Prod is more stable, but may not have the most recent additions to Hopskotch. To use dev instead, you will simply need to sign up for a dev Hopskotch account. Note that accounts, credentials, and topics are not shared between prod and dev, so you cannot access information in the other instance.
-
-To create an account on the dev instance, log in at https://hop.scimma.org/IAM/.
-
-The management of credentials on dev can be done at 
-
-The remaining steps are identical to the above prod tutorial, but you must add your dev credential to `hop-client` separately (note the different `Hostname`):
-```
-hop auth add
-Username: <paste-your-username>
-Password: <paste-your-password>    # note that this will not show your password; just press enter after you paste it
-Hostname (may be empty): dev.hop.scimma.org
-```
-
-Note that the topics on dev are accessed via `kafka://dev.hop.scimma.org` (not `kafka://kafka.scimma.org` as in prod).
 
 ## Using a local kafka server instead of Hopskotch
 The `hop-client` can be used with a local (or self-hosted) kafka server instead of the cloud-based Hopskotch. This has the advantage of easy testing since Hopskotch accounts are not required. The [scimma-server-container](https://github.com/scimma/scimma-server-container) is one method for this. This method requires [Docker](https://www.docker.com/resources/what-container) to use the server container.
