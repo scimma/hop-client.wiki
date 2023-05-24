@@ -125,10 +125,10 @@ echo '{"content": "initial message"}' | hop publish -f BLOB test.topic2 --no-aut
 
 ### `hop-client` package repositories
 * pypi: https://pypi.org/project/hop-client/
-* conda: https://anaconda.org/scimma/hop-client
+* conda: https://github.com/conda-forge/hop-client-feedstock
 
 ### SCiMMA webpages
-* homepage: https://hop.scimma.org/
+* homepage: https://scimma.org/
 
 ## Troubleshooting
 If you have set up an account and stored your credentials correctly, but are having issues, try methods in this section. You can also gather verbose logging from the `hop-client` by using the `debug` flag via `hop -d ...`. 
@@ -139,11 +139,3 @@ Errors like this suggest that your network may be blocking outbound connections 
 Test to see if this port is open on your network: (this will quickly print `P0` if the port is open; if not, it will hang for a minute and then print `1`)
 `echo 'test' | nc -w 10 kafka.scimma.org 9092; echo $?`
 
-### Request Group Access (if needed)
-Once your account has been approved, you will have the `SCiMMA Active Collaborator` status, which should automatically grant you access to Hopskotch as a `kafkaUser`.
-
-If you do not have `kafkaUser` status, you must add yourself to the Hopskotch user group inside COManage:
-* Go to https://registry.scimma.org/registry/co_petitions/start/coef:127
-* Select "Manage My Group Memberships" in the upper-right
-* Find the `kafkaUsers` group (it may not be on the first page) and select the "Member" checkbox
-* Select `SAVE` in the bottom-right
