@@ -83,7 +83,7 @@ hop subscribe kafka://kafka.scimma.org/sys.heartbeat
 
 To read all messages from the `gcn.circular` topic (warning: this contains many messages and may fill your terminal):
 ```
-hop subscribe kafka://kafka.scimma.org/gcn.circular -s EARLIEST
+hop subscribe kafka://kafka.scimma.org/gcn.circulars -s EARLIEST
 ```
 
 # Miscellaneous
