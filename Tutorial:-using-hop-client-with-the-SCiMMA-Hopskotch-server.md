@@ -17,7 +17,7 @@ When installing `hop-client`, a virtual environment is recommended to manage pac
   python3 -m venv hop-venv
   source hop-venv/bin/activate
   pip install pip --upgrade
-  pip install hop-client
+  pip install -U hop-client
   ```
 * conda:
   ```
@@ -52,10 +52,10 @@ hop auth locate
 Once you have your credentials, you will be able to read from public topics, such as GCN Circulars or the Hopskotch system heartbeat (enter `Ctrl-C` to exit the commands):
 ```
 $ hop subscribe kafka://kafka.scimma.org/sys.heartbeat
-$ hop subscribe kafka://kafka.scimma.org/gcn.circular
+$ hop subscribe kafka://kafka.scimma.org/gcn.circulars
 ```
 
-A full list of topics can be found via `hop list-topics kafka://kafka.scimma.org`. To access topics in other groups, a SCiMMA group admin must add you to the corresponding group.
+A full list of public topics can be found via `hop list-topics kafka://kafka.scimma.org`. To access topics in other groups, a SCiMMA group admin must add you to the corresponding group.
 
 Once you are in the group, you must then add topic permissions to your Hopskotch account for the new topics before you can access them: 
 * Go to the [Hopskotch auth website](https://my.hop.scimma.org/hopauth/) to `Edit` your `Active Credentials`
